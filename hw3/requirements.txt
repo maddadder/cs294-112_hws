@@ -1,0 +1,8 @@
+gym==0.10.5
+gym[atari]
+box2d
+mujoco-py==[REDACTED-public_ip]
+tensorflow
+numpy
+seaborn
+opencv-python

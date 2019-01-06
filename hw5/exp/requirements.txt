@@ -1,0 +1,6 @@
+gym==0.10.5
+mujoco-py==[REDACTED-public_ip]
+tensorflow
+numpy
+seaborn
+tqdm
