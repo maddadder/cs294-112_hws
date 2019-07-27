@@ -1,8 +1,9 @@
 gym==0.10.5
-gym[atari]
+gym[all]
 box2d
-mujoco-py==[REDACTED-public_ip]
-tensorflow
+#mujoco-py==[REDACTED-public_ip]
+tensorflow-gpu
 numpy
 seaborn
 opencv-python
+pyglet==1.3.2

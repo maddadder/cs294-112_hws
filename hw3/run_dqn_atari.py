@@ -12,6 +12,8 @@ import dqn
 from dqn_utils import *
 from atari_wrappers import *
 
+import sys
+
 tf.logging.set_verbosity(tf.logging.ERROR)
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
 
@@ -114,7 +116,7 @@ def get_session():
     return session
 
 def get_env(task, seed):
-    env = gym.make('PongNoFrameskip-v4')
+    env = task
 
     set_global_seeds(seed)
     env.seed(seed)
@@ -140,7 +142,7 @@ def main():
         os.makedirs('data')
     
     # Get Atari games.
-    task = gym.make('PongNoFrameskip-v4')
+    task = gym.make(args.exp_name)
 
     # Run training
     seed = random.randint(0, 9999)
